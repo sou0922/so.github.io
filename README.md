@@ -1,76 +1,27 @@
-# So Tamaki | Portfolio
+## 開発環境の起動（Node.js 22）
 
-This repository contains my personal portfolio website.
+```sh
+source ~/.nvm/nvm.sh
+nvm use 22
+npm ci
+npm run dev
+```
 
-## Overview
+## 編集する場所
 
-- Name: So Tamaki
-- Title: CS Student from JAPAN
-- Focus: Building innovative solutions and meaningful experiences through technology
+| 変更したい内容 | 編集先 |
+| --- | --- |
+| 名前・所属・自己紹介 | [src/data/profile.ts](src/data/profile.ts) の `name`・`role`・`bio` |
+| メール・GitHub・LinkedIn | [src/data/profile.ts](src/data/profile.ts) の `email`・`github`・`linkedin` |
+| 学歴・スキル | [src/data/profile.ts](src/data/profile.ts) の `education`・`skills` |
+| 経歴 | [src/data/experience.ts](src/data/experience.ts) の `experience` |
+| 研究・プロジェクト | [src/data/projects.ts](src/data/projects.ts) の `projects`。追加時は新しい `id` を指定 |
+| 各研究のリンク先・表示名 | 同じ項目の `link`・`linkLabel`。URLが空なら非表示、表示名が空なら「リンク」 |
+| 写真・アイコン | [public/profile.JPEG](public/profile.JPEG)・[public/favicon.svg](public/favicon.svg) |
+| 見出し・ボタンの日本語訳 | [src/i18n/ja.ts](src/i18n/ja.ts) |
+| 配色・レイアウト | [src/styles/globals.css](src/styles/globals.css)・[src/styles/nature.css](src/styles/nature.css) |
+| マーモットのモデル・表示 | [public/models/Marmot.vrm](public/models/Marmot.vrm)・[src/styles/marmot.css](src/styles/marmot.css) |
+| マーモットの返事 | [src/components/MarmotCompanion.tsx](src/components/MarmotCompanion.tsx) の `replies` |
+| 初期タイトル・説明・JavaScript無効時の連絡先 | [index.html](index.html) |
 
-## Work Experience
-
-- 2025.1 - Present: Web Application Engineer Intern, Nintendo
-	- Developed and maintained responsive web applications using Java, Python, and modern frameworks
-	- Integrated third-party services and APIs
-	- Deployed and monitored applications in AWS cloud environments
-- 2026.6 - 2026.8: Machine Learning Engineer Intern, MIXI
-	- Coming soon...
-- 2022.4 - 2026.3: Private Tutor, Humallage
-	- Conducted individualized and group lessons across high school subjects
-	- Provided guidance and study strategies for college entry exams
-	- Analyzed mock exam results and delivered feedback sessions
-- 2024.8: Software Engineer Intern, FUJIFILM Software
-	- Developed medical support software using C#
-	- Collaborated with cross-functional teams
-	- Proposed and presented development ideas to senior staff
-
-## Education
-
-- 2026.4 - 2028.3: Master of Computer Science, NAIST
-	- Lab: Large-Scale Systems Management Laboratory
-	- GPA: xxx
-	- Research: Multi-hop split learning using MPTCP and TPROXY in a Mininet-based environment
-- 2022.4 - 2026.3: Bachelor of Computer Science, Kindai University
-	- Lab: Large Scale Information Processing System Lab (Mizlab)
-	- GPA: 3.77
-	- Research: Optimization of model selection and transmission in distributed federated learning
-- 2024.4 - 2024.8: Global Study Program (Exchange Program), University of California, Davis
-	- Completed 5 computer science courses including Algorithm Design and Data Structures
-	- Implemented the Enigma encryption machine in C
-
-## Other Relevant Experience
-
-- 2024.11 - 2026.3: Student Ambassador, NVIDIA AI Technology Center
-- 2026.2: Technical Presentation & Demo, NVIDIA AI Technology Center
-	- Federated Learning Powered by Digital Twins
-- 2025.12: Student Volunteer, ACM SIGGRAPH Asia 2025 (Hong Kong)
-- 2025.8: Technical Presentation & Demo, NVIDIA AI Technology Center
-	- Streaming Omniverse Virtual Environments to HMDs
-- 2025.5: Interpreter, Expo 2025 Osaka
-- 2024.12: Student Volunteer, ACM SIGGRAPH Asia 2024 (Tokyo)
-
-## Awards & Certifications
-
-- AWS Academy Graduate: AWS Academy Machine Learning Foundations
-- Japanese Driver's License: Ordinary Vehicle
-- TOEIC L & R: 805 points
-
-## Skills
-
-- HTML/CSS
-- Java
-- JavaScript
-- GAS
-- TypeScript
-- Python
-- React
-- Node.js
-- Next.js
-- AWS
-- GCP
-- Docker
-- Git
-- MySQL
-- Mininet
-- Microsoft Office
+日英の文章は同じ項目の `ja`（日本語）と `en`（英語）を編集します。学歴・経歴・研究は配列の上から順に表示されます。
