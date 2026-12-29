@@ -6,7 +6,7 @@ export const experience = [
     year: { en: '2025.01 — Present', ja: '2025.01 — 現在' },
     description: {
       en: 'I develop web applications and cloud-based systems using services such as AWS, set up CI/CD pipelines with GitHub Actions and infrastructure as code (IaC) tools, and build monitoring infrastructure for web systems.',
-      ja: 'WebアプリケーションやAWS等のクラウドサービスを活用したシステムの開発に加え、GitHub ActionsやIaCツールを用いたCI/CD環境の構築、Webシステムのモニタリング・監視基盤の開発および関連業務を担当しています。',
+      ja: 'WebアプリケーションやAWS等のクラウドサービスを活用したシステムの開発に加え、GitHub ActionsやIaCツールを用いたCI/CD環境の構築、Webシステムのモニタリング・監視基盤の開発および関連業務を担当。',
     },
   },
   {
