@@ -242,7 +242,7 @@ test('experience categories and internship article match their entries', async (
   await expect(experience.filter({ hasText: 'Sansan' }).getByRole('link', { name: 'Internship article' }))
     .toHaveAttribute('href', 'https://buildersbox.corp-sansan.com/entry/2026/10/23/150000');
   const pksha = experience.filter({ hasText: 'PKSHA Technology' });
-  await expect(pksha).toContainText('AI Solution');
+  await expect(pksha).toContainText('AI Research & Solution');
   await expect(pksha.getByRole('link')).toHaveCount(0);
   await page.goto('/#/about');
   await expect(page.locator('.more-about')).toHaveCount(0);

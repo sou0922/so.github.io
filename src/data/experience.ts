@@ -5,8 +5,8 @@ export const experience = [
     role: { en: 'Web Application Engineer', ja: 'Webアプリケーションエンジニア' },
     year: { en: '2025.01 — Present', ja: '2025.01 — 現在' },
     description: {
-      en: 'Developing responsive web applications with Java and Python, integrating services and APIs, and deploying and monitoring applications on AWS.',
-      ja: 'JavaとPythonによるWebアプリケーション開発、サービス・API連携、AWS上でのデプロイと運用監視に従事。',
+      en: 'I develop web applications and cloud-based systems using services such as AWS, set up CI/CD pipelines with GitHub Actions and infrastructure as code (IaC) tools, and build monitoring infrastructure for web systems.',
+      ja: 'WebアプリケーションやAWS等のクラウドサービスを活用したシステムの開発に加え、GitHub ActionsやIaCツールを用いたCI/CD環境の構築、Webシステムのモニタリング・監視基盤の開発および関連業務を担当。',
     },
   },
   {
@@ -26,8 +26,8 @@ export const experience = [
     role: { en: 'Software Engineer', ja: 'ソフトウェアエンジニア' },
     year: '2026.08 — 2026.09',
     description: {
-      en: 'Worked with engineers on the AI Solution team to develop and improve software for AI systems in production.',
-      ja: 'AI Solutionチームのエンジニアと共同で、本番稼働中のAIシステムを支えるソフトウェアを開発・改善。',
+      en: 'Worked with engineers on the AI Research & Solution team to develop and improve software for AI systems in production.',
+      ja: 'AI Research & Solutionチームのエンジニアと共同で、本番稼働中のAIシステムを支えるソフトウェアを開発・改善。',
     },
   },
   {
@@ -46,8 +46,8 @@ export const experience = [
     role: { en: 'Machine Learning Engineer', ja: '機械学習エンジニア' },
     year: '2026.06 — 2026.08',
     description: {
-      en: 'Machine learning development for the mitene business, collaborating with engineers on a large-scale consumer service.',
-      ja: '「みてね」事業で機械学習の開発に従事。エンジニアと協力し、大規模なコンシューマーサービスに関わる経験を積む。',
+      en: 'Developed machine learning features and sped up clustering for mitene, a large-scale consumer service.',
+      ja: '「みてね」事業で機械学習の開発に従事。クラスタリングの高速化を行い、大規模なコンシューマーサービスに関わる経験を積む。',
     },
   },
   {
@@ -66,8 +66,8 @@ export const experience = [
     role: { en: 'Private Tutor', ja: '学習塾講師' },
     year: '2022.04 — 2026.03',
     description: {
-      en: 'Individual and group lessons, tailored study strategies, and exam analysis to support students in reaching their academic goals.',
-      ja: '個別・集団授業、学習計画の提案、模試の分析を通じて、生徒の目標達成を支援。',
+      en: 'Taught English, mathematics, physics, chemistry, and computer science at Toshin Satellite Preparatory School. Helped students meet their goals by recommending study plans and analyzing mock exam results.',
+      ja: '東進衛星予備校において、英語、数学、物理、化学、情報の指導に加え、学習計画の提案、模試の分析を通じて、生徒の目標達成を支援。',
     },
   },
   {
@@ -76,8 +76,8 @@ export const experience = [
     role: { en: 'Student Volunteer', ja: '学生ボランティア' },
     year: '2025.12',
     description: {
-      en: 'Supported conference operations in Hong Kong and assisted international attendees.',
-      ja: '香港大会で国際会議の運営を補助し、海外からの参加者を案内。',
+      en: 'Supported conference operations in Hong Kong and helped local and international attendees navigate the event.',
+      ja: '香港大会で国際会議の運営を補助し、国内外からの参加者を案内。',
     },
   },
   {
@@ -96,8 +96,8 @@ export const experience = [
     role: { en: 'Student Volunteer', ja: '学生ボランティア' },
     year: '2024.12',
     description: {
-      en: 'Supported conference operations in Tokyo and assisted international attendees.',
-      ja: '東京大会で国際会議の運営を補助し、海外からの参加者を案内。',
+      en: 'Supported conference operations in Tokyo and helped local and international attendees navigate the event.',
+      ja: '東京大会で国際会議の運営を補助し、国内外からの参加者を案内。',
     },
   },
   {
@@ -106,8 +106,8 @@ export const experience = [
     role: { en: 'Software Engineer', ja: 'ソフトウェアエンジニア' },
     year: '2024.08',
     description: {
-      en: 'Developed medical support software in C#, collaborated across disciplines, and presented ideas to improve clinical workflows.',
-      ja: 'C#で医療支援ソフトウェアを開発。職種を越えて協力し、医療現場の業務改善に向けたアイデアを提案。',
+      en: 'Developed medical support software in C# and proposed improvements to clinical workflows.',
+      ja: 'C#で医療支援ソフトウェアを開発。医療現場の業務改善に向けたアイデアを提案。',
     },
   },
 ];

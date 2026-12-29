@@ -107,8 +107,8 @@ export const projects: Project[] = [
     category: 'Business contest',
     year: '',
     description: {
-      en: 'A team knowledge-sharing app selected as a finalist in a business contest.',
-      ja: '業務のノウハウをチームで共有・再活用するアプリを開発。ビジネスコンテストでファイナリストに選出。',
+      en: 'Developed an app that helps teams share and reuse practical knowledge. The project was selected as a finalist in a business contest and received a cash prize.',
+      ja: '業務のノウハウをチームで共有・再活用するアプリを開発。ビジネスコンテストでファイナリストに選出され、賞金を獲得。',
     },
     link: 'https://youtu.be/xSOrmM3CMG8?t=4381',
     linkLabel: 'Presentation video',
